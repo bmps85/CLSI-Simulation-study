@@ -11,11 +11,11 @@ library(dplyr)
 
 ## ---- sources ----
 
-source("EP15_Evaluation_Functions.r")
-source("EP15_implementation_Functions.r")
-source("Data_generation.r")
-source("Structural_validation.r")
-source("Others.r")
+source("EP15_Evaluation_Functions.R")
+source("EP15_implementation_Functions.R")
+source("Data_generation.R")
+source("Structural_validation.R")
+source("Others.R")
 
 ## ---- set number of simulations. ----
 
